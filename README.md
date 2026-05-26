@@ -83,4 +83,4 @@ Netlify settings:
 ## Links
 
 - GitHub repository: add your repository URL here after pushing
-- Live deployed URL: add your Vercel or Netlify URL here after deployment
+- Live deployed URL: https://book-management-system-react-rust.vercel.app
